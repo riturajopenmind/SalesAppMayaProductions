@@ -1,0 +1,10 @@
+<mvc:View 
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="salesapp.controller.Customer">
+    <Page title="Customer">
+        <content>
+            <Text text="Customer Page"/>
+        </content>
+    </Page>
+</mvc:View>
